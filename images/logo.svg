@@ -1,0 +1,32 @@
+<!--ChatGPT help with formatting svg code-->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 200 200"
+     role="img"
+     aria-labelledby="logo-title">
+
+    <title id="logo-title">Got Your Goat logo</title>
+
+    <!-- ChatGPT assistance with hand-written SVG goat logo -->
+
+    <!-- White horseshoe-shaped horns -->
+    <path d="M80 10 L74 20 L72 30 L74 40
+             L80 50 L88 56 L100 60 L112 56
+             L120 50 L126 40 L128 30
+             L126 20 L120 10"
+          fill="none"
+          stroke="#FFFFFF"
+          stroke-width="10"
+          stroke-linejoin="round"
+          stroke-linecap="round" />
+
+    <!-- Brown triangular ears and beard -->
+    <polygon points="100,180 145,50 55,50"
+             fill="#38302A" />
+
+    <!-- Stretched circle creates the gray oval goat face -->
+    <circle cx="0" cy="0" r="1"
+            transform="translate(100 95) scale(35 48)"
+            fill="#929491" />
+
+</svg>
