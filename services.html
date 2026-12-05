@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- ChatGPT assistance with updating the page title.
+     The title identifies the Services page in the
+     browser tab and distinguishes it from other pages. -->
+  <title>Our Services | Got Your Goat</title>
+
+<!-- ChatGPT assistance with adding the required Tailwind CDN.
+     Tailwind provides utility classes for styling a separate
+     section of the Services page. -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+ 
+<body>
+ 
+ 
+
+<header>
+  
+<!--Navigation source Playground -->
+
+<!-- ChatGPT help with responsive hamburger navigation -->
+<nav class="nav">
+
+    <!-- ChatGPT assistance replacing original PNG goat logo.
+     Hand-written SVG logo stored in a separate file
+     so the same logo can be reused on all pages. -->
+
+<img src="images/logo.svg"
+     alt="Got Your Goat logo"
+     class="logo">
+
+    <!-- ChatGPT help with HTML and CSS hamburger menu -->
+   <!-- ChatGPT help with replacing the checkbox with a button.
+     The button uses JavaScript to open and close the mobile menu.
+     Aria-expanded tells screen readers if the menu is open or closed.
+     The character code 9776 displays the three hamburger bars. -->
+
+<button type="button" class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav">
+    &#9776;
+</button>
+
+<ul class="links" id="primary-nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<main>
+
+  <!--ChatGPT help with hero-->
+
+<section class="services-hero">
+    <h1>Got Your Goat Services</h1>
+     <p>Got Your Goat provides a variety of services including petting zoo, goat yoga classes, etc</p>
+</section>
+
+
+<!--ChatGPT help with code for adding icons that originally included styled background changed to allow
+icon images-->
+<!--ChatGPT help with changing code for adding new png icons-->
+<!--div class services includes all cards while service for each individual card-->
+<!--HTML Playground Service card-->
+
+<!--WHAT TO ADD: EACH CARD NEEDS 
+a name/title, a short description, and a price OR call-to-action.
+
+-->
+<!-- ChatGPT assistance with heading hierarchy for accessibility.
+     H2 introduces the services grid before the H3 card titles. -->
+<h2 class="text-center font-bold text-2xl text-[#38302A]">Explore Our Services</h2>
+
+<div class="services">
+<div class="service">
+    <div class="icon">
+        <img src="images/goat.png" alt="Petting zoo">
+        <!--Flaticon attributed to Magnific-->
+    </div>
+    <h3>Petting Zoo</h3>
+    <p>Visit our many animals at our petting zoo.</p>
+    <a href="contact.html">Learn more about our visiting hours</a>
+</div>
+
+ <div class="service">
+    <div class="icon">
+        <img src="images/party.png" alt="Face with party hat and party blower">
+        <!--Flaticon attributed to Magnific-->
+    </div>
+    <h3>Party Hosting</h3>
+    <p>We host fun birthday celebrations.</p>
+    <a href="contact.html">Click here to learn more about our party packages</a>
+</div>
+
+<div class="service">
+    <div class="icon">
+        <img src="images/goatyogachatgpt.png" alt="Woman practicing yoga beside a goat">
+        <!-- Goat yoga icon created using ChatGPT prompts -->
+    </div>
+    <h3>Goat Yoga Classes</h3>
+    <p>Relax and enjoy our goat yoga classes.</p>
+    <a href="contact.html">Learn more about our goat yoga classes</a>
+</div>
+
+<div class="service">
+    <div class="icon">
+        <img src="images/summerdaycamp.png" alt="Children with goat and hay bales in sun">
+        <!--Summer camp icon created with ChatGPT prompts-->
+    </div>
+    <h3>Summer Camps</h3>
+    <p>We host summer camps from grades kindergarten to 8th grade.</p>
+    <a href="contact.html">Learn more about our summer camps</a>
+  </div>
+  
+
+
+
+
+<div class="service">
+    <div class="icon">
+    <img src="images/field-trip.png" alt="school bus with globe in background">
+    <!--image source gravisio - Flaticon-->
+    </div>
+    <h3>School Field Trips</h3>
+    <p>Our field trips are a great educational opportunity to learn about nature.</p>
+    <a href="contact.html">Learn more about our educational programs for students</a>
+  </div>
+
+  <!-- ChatGPT assistance with formatting the sixth
+     service card for fall festival. -->
+     <!--Fall Festival icon created with ChatGPT prompts-->
+<div class="service">
+    <div class="icon">
+        <img src="images/fallfestgoat.png" alt="Fall festival at the farm">
+    </div>
+    <h3>Fall Festival</h3>
+    <p>Our yearly Fall Festival features hayrides and a
+   pumpkin patch. Even our goats join in the fun
+   by wearing comfortable animal friendly costumes.</p>
+    <a href="contact.html">Learn more about our fall festival</a>
+</div>
+
+<!--ChatGPT help with missing div to close services grid-->
+
+<!-- Closes the entire six-card services grid -->
+</div>
+
+
+<!-- TAILWIND SECTION -->
+<!-- ChatGPT assistance with Tailwind utility classes.
+     Responsive classes adjust spacing, text size
+     and columns for different screen sizes.
+     Hover classes change colors when visitors
+     move their mouse over the links. -->
+
+<section class="bg-[#BEB3A0] text-[#38302A] p-6 sm:p-8">
+    <h2 class="text-2xl md:text-3xl font-bold text-center mb-6">
+        Frequently Asked Questions
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="bg-white rounded-lg p-5">
+            <h3 class="font-bold mb-3">How long has Got Your Goat been in business?</h3>
+            <p>It's been 15 years since Mary bought her first goat Nana.
+        By 2022, the farm grew to include 20 additional goats.</p>
+        </div>
+
+        <div class="bg-white rounded-lg p-5">
+            <h3 class="font-bold mb-3">Are children allowed to attend Goat Yoga Classes?</h3>
+            <p>Our yoga classes are set up for ages 16 and up. We do offer daycare for those
+               who have younger children so that the parent can enjoy a break while the children
+               are entertained by our staff.</p>
+        </div>
+
+        <div class="bg-white rounded-lg p-5">
+            <h3 class="font-bold mb-3">Do you have any other animals besides goats?</h3>
+            <p>We have a cow that had been adopted named Sunny. We also have a few chickens
+                and ducks. But our main focus is our goat sanctuary.</p>
+        </div>
+
+    </div>
+
+    <div class="text-center mt-6">
+        <a href="contact.html"
+           class="inline-block bg-white text-[#38302A] rounded-lg px-6 py-3 font-bold hover:bg-[#38302A] hover:text-white">
+            Ask Us a Question
+        </a>
+    </div>
+</section>
+
+<!--ChatGPT help with CTA for contact button-->
+<!-- Final CTA reuses existing shared CSS styling -->
+<section class="cta-section">
+    <h2>Come Visit Our Farm!</h2>
+    <p>Contact us to learn more about our services.</p>
+    <a href="contact.html" class="cta-button">Contact Us</a>
+</section>
+
+ </main>
+
+
+<!--ChatGPT help with footer and copyright-->
+<footer>
+
+    <p>Petting Zoo | Goat Yoga</p>
+
+    <!-- ChatGPT assistance adding a clickable contact email.
+         Mailto opens the visitor's email application. -->
+    <p>Email: <a href="mailto:info@gotyourgoat.example">info@gotyourgoat.example</a></p>
+
+<p>Follow Got Your Goat on Social Media</p>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://x.com/">Twitter (X)</a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+        &copy; 2026 Got Your Goat. All rights reserved.
+    </p>
+
+</footer>
+
+<!-- ChatGPT assistance: Links external JavaScript file
+     to control the hamburger navigation menu. -->
+<script src="js/script.js"></script>
+
+</body>
+</html>

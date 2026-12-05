@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <!-- ChatGPT assistance with updating the page title.
+     The title identifies the Contact page in the
+     browser tab and distinguishes it from other pages. -->
+   <title>Contact Us | Got Your Goat</title>
+    <link rel="stylesheet" href="css/style.css"></head>
+  
+ 
+<body>
+ 
+    <!--ChatGPT assistance with icon of goat from Flaticon attributed to creator Three musketeers-->
+      <!--ChatGPT help with logo-->
+
+<header>
+    
+
+<!--Navigation source Playground added flaticon instead of logo code-->
+
+<!-- ChatGPT help with responsive hamburger navigation -->
+<nav class="nav">
+
+  <!-- ChatGPT assistance replacing original PNG goat logo.
+     Hand-written SVG logo stored in a separate file
+     so the same logo can be reused on all pages. -->
+
+<img src="images/logo.svg"
+     alt="Got Your Goat logo"
+     class="logo">
+    <!-- ChatGPT help with HTML and CSS hamburger menu -->
+
+
+    <!-- ChatGPT help with connecting the hamburger button
+     to JavaScript. Aria-expanded tells screen readers
+     whether the mobile navigation menu is open. -->
+
+<button type="button" class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav">
+    ☰
+</button>
+
+<ul class="links" id="primary-nav">
+
+ 
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+</nav>
+
+
+</header>
+
+
+<main>
+
+
+
+
+    <!-- ChatGPT assistance with reusing the existing hero
+         styling for consistent colors and spacing. -->
+
+    <section class="services-hero">
+        <h1>Contact Us</h1>
+        <p>Contact us to learn more about our goat family,
+            farm visits and services.</p>
+    </section>
+
+
+<!--ChatGPT assistance with Formspree code and setup-->    
+<!-- modify this form HTML and place wherever you want your form -->
+<!-- Formspree contact form -->
+<!-- ChatGPT assistance adapting the professor's form template.
+     POST sends the completed form to Formspree for email delivery.
+     Labels identify each field and improve accessibility. -->
+
+<form id="contact-form"
+      action="https://formspree.io/f/xvkrpney"
+      method="POST">
+
+    <!-- Required name field identifies the sender. -->
+    <label for="name">Your name</label>
+    <input type="text" id="name" name="name" required>
+
+    <!-- Email type checks for a valid email format. -->
+    <label for="email">Your email</label>
+    <input type="email" id="email" name="email" required>
+
+    <!-- Optional subject identifies the reason for contacting us. -->
+    <label for="subject">Subject</label>
+    <input type="text" id="subject" name="subject">
+
+    <!-- Required message must contain at least 10 characters.
+         Minlength allows the browser to check message length. -->
+    <label for="message">Your message</label>
+    <textarea id="message" name="message"
+              rows="5" minlength="10" required></textarea>
+
+    <!-- Submit button sends the completed form to Formspree. -->
+    <button type="submit">Send message</button>
+
+</form>
+
+<!--Contact Address-->
+
+
+<!-- Farm contact information -->
+<!-- ChatGPT assistance with formatting contact details.
+     Reuses existing CTA section styling for visual consistency.
+     Contact details are fictional for this student project. -->
+
+<section class="cta-section">
+    <h2>Visit Got Your Goat</h2>
+
+    <address>
+        <p>
+            101 Farm Lane<br>
+            Herndon, VA
+        </p>
+
+        <p>Phone: <a href="tel:+17035550112">703-555-0112</a></p>
+
+        <p>Email: <a href="mailto:info@gotyourgoat.example">info@gotyourgoat.example</a></p>
+    </address>
+
+    <p>Please use our contact form for inquiries.</p>
+</section>
+
+</main>
+
+
+<!--Footer shared with about page-->
+<!--ChatGPT help with footer and copyright-->
+<footer>
+
+    <p>Petting Zoo | Goat Yoga</p>
+
+    <!-- ChatGPT assistance adding a clickable contact email.
+     Mailto opens the visitor's email application. -->
+<p>Email: <a href="mailto:info@gotyourgoat.example">info@gotyourgoat.example</a></p>
+
+<p>Follow Got Your Goat on Social Media</p>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://x.com/">Twitter (X)</a>
+    </div>
+
+    
+
+    <!-- Copyright -->
+    <p class="copyright">
+        &copy; 2026 Got Your Goat. All rights reserved.
+    </p>
+
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ChatGPT assistance with updating the page title.
+     The title identifies the Gallery page in the
+     browser tab and distinguishes it from other pages. -->
+   <title>Gallery Page | Got Your Goat</title>
+    <link rel="stylesheet" href="css/style.css"></head>
+ 
+<body>
+ 
+
+
+<header>
+    
+
+
+
+<!-- ChatGPT help with responsive hamburger navigation -->
+<nav class="nav">
+
+    <!-- ChatGPT assistance replacing original PNG goat logo.
+     Hand-written SVG logo stored in a separate file
+     so the same logo can be reused on all pages. -->
+
+<img src="images/logo.svg"
+     alt="Got Your Goat logo"
+     class="logo">
+
+    <!-- ChatGPT help with replacing the checkbox with a button.
+     The button uses JavaScript to open and close the mobile menu.
+     Aria-expanded tells screen readers if the menu is open or closed.
+     The character code 9776 displays the three hamburger bars. -->
+
+<button type="button" class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav">
+    &#9776;
+</button>
+
+<ul class="links" id="primary-nav">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+
+
+<main>
+<section>
+    <!-- Main heading identifies the purpose of this page -->
+    <!-- ChatGPT assistance with formatting the Gallery hero.
+     Reuses the existing hero styling for visual consistency. -->
+<section class="services-hero">
+    <h1>Got Your Goat Gallery</h1>
+    <p>Welcome to Got Your Goat Gallery Page. You can find a collection of
+        photos, video and audio of our goat family.</p>
+</section>
+
+</section>
+
+
+
+<!--Gallery Photo section-->
+<!--Code from Dr. G's HTML CSS Playground auto-fit images-->
+<!--ChatGPT help with replacing numbered boxes with photographs-->
+
+<div class="gallery">
+
+    <!--Image 1-->
+<!-- ChatGPT assistance with figure and figcaption.
+     Figure groups the photograph with its visible caption. -->
+<figure class="item">
+    <img src="images/goatcloseup.jpg" alt="Adult black and gray goat with blue eyes looking into camera">
+    <figcaption>Meet our oldest goat Randy who is always looking for a close up.</figcaption>
+</figure>
+
+
+    <!--Image 2-->
+   
+
+    <figure class="item">
+    <img src="images/browngoat.jpg" alt="Adult brown goat side view">
+    <figcaption>Nana our friendly mama goat.</figcaption>
+</figure>
+
+
+ <!--Image 3-->
+    <figure class="item">
+    <img src="images/3goats.jpg" alt="Three goats behind fence staring sideways">
+    <figcaption>This goat trio is nicked named The Three Stooges.</figcaption>
+</figure>
+
+<!--Image 4-->
+    <figure class="item">
+    <img src="images/feedingtime.jpg" alt="Two young goats eating out of human hand">
+    <figcaption>Our goat twins enjoy a snack from one of our visitors.</figcaption>
+</figure>
+
+
+
+
+     <!--Image 5-->
+  <figure class="item">
+    <img src="images/goatwithcow.jpg" alt="Goat and cow leaning over fence while looking into camera">
+    <figcaption>Our only cow named Libby loves a visit from her best goat friend Elsie .</figcaption>
+</figure>
+
+
+ <!--Image 6-->
+<figure class="item">
+    <img src="images/darkbrowngoat.jpg" alt="Dark brown goat looking into the camera">
+    <figcaption>Charlie wanting to socialize with visitors.</figcaption>
+</figure>
+
+
+ <!--Image 7-->
+<figure class="item">
+    <img src="images/beardedgoat.jpg" alt="Adult goat with long beard with long horns standing sideways">
+    <figcaption>Randy is proud of his long beard.</figcaption>
+</figure>
+
+
+
+<figure class="item">
+    <img src="images/3tandingbabygoats.jpg" alt="Three baby goats on a tree stump one is sitting while the other two are standing.">
+    <figcaption>Our baby goats love to pose for photos on our barn tree stump.</figcaption>
+</figure>
+
+ <!--Image 8-->
+<!--Image 9-->
+<figure class="item">
+    <img src="images/naptime.jpg" alt="Five baby goats resting together on a large tree stump">
+    <figcaption>Afternoon nap time for our baby goats.</figcaption>
+</figure>
+
+</div>
+
+
+<!--Video section-->
+<!--Pixabay vide credited to FriedeDia-->
+<!--ChatGPT help with formatting video-->
+<!--remove 100% to allow CSS to control video size-->
+<div>
+<figure>
+  <video controls preload="metadata">
+    <source src="media/goatvideopixabay.mp4" type="video/mp4">
+    Your browser does not support embedded video.
+    <a href="media/goatvideopixabay.mp4">Download the video</a> instead.
+    <!--video source credit FriedeDia from Pixabay-->
+  </video>
+  <figcaption>
+    Short video of brown goat staring at camera while eating grass and right eye winking while ear moves.
+<!--removed transcript section-->
+  </figcaption>
+</figure>
+
+</div>
+  
+<!-- Audio sound effect by DragonStudio from Pixabay -->
+<!-- ChatGPT assistance with correcting audio syntax.
+     Controls allow visitors to play and pause audio.
+     The source identifies the location and file type. -->
+
+<figure class="gallery-audio">
+    <audio controls preload="metadata">
+        <source src="media/goatsoundbydragonstudiopixabay.mp3" type="audio/mpeg">
+        Your browser does not support embedded audio.
+        <a href="media/goatsoundbydragonstudiopixabay.mp3">
+            Download the goat sound effect
+        </a>.
+    </audio>
+    <figcaption>
+    Short audio of goat gleefully singing        
+    <!--Sound effect by DragonStudio from Pixabay.-->
+    </figcaption>
+</figure>
+
+
+</main>
+
+
+<!--ChatGPT help with footer and copyright-->
+
+<footer>
+
+    <p>Petting Zoo | Goat Yoga</p>
+
+    <!-- ChatGPT assistance adding a clickable contact email.
+         Mailto opens the visitor's email application. -->
+    <p>Email: <a href="mailto:info@gotyourgoat.example">info@gotyourgoat.example</a></p>
+
+ 
+
+ 
+
+<p>Follow Got Your Goat on Social Media</p>
+
+    <div class="social-links">
+        <a href="https://www.facebook.com/">Facebook</a>
+        <a href="https://www.instagram.com/">Instagram</a>
+        <a href="https://x.com/">Twitter (X)</a>
+    </div>
+
+    <!-- Copyright -->
+    <p class="copyright">
+        &copy; 2026 Got Your Goat. All rights reserved.
+    </p>
+
+</footer>
+
+<!-- ChatGPT assistance: Links external JavaScript file
+     to control the hamburger navigation menu. -->
+<script src="js/script.js"></script>
+
+</body>
+</html>
+
